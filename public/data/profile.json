@@ -12,10 +12,10 @@
             "localized_name_stylized": "<img src='images/svg/logo.svg' style='width:27px; margin-top:-5px; margin-right:9px;'><strong>ADITYA {{KALE}}</strong>",
             "status_message_available_for_freelance": "Available For Hire",
             "roles": [
-                "Backend Developer",
-                "Frontend Developer",
-                "UX Designer",
                 "Software Engineer",
+                "Full-Stack Developer",
+                "Backend Engineer",
+                "System Design Enthusiast",
                 "Competitive Programmer"
             ],
             "name_pronunciation_ipa": "",

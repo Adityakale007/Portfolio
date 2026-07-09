@@ -1,0 +1,111 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Experience",
+                "title_short_nav": "Experience",
+                "title_long_prefix": "My",
+                "title_long": "{{Professional}} Experience"
+            },
+            "es": {
+                "title_short": "Experiencia",
+                "title_short_nav": "Experiencia",
+                "title_long_prefix": "Mi",
+                "title_long": "{{Experiencia}} Profesional"
+            },
+            "fr": {
+                "title_short": "Expérience",
+                "title_short_nav": "Expérience",
+                "title_long_prefix": "Mon",
+                "title_long": "{{Expérience}} Professionnelle"
+            },
+            "ko": {
+                "title_short": "경력",
+                "title_short_nav": "경력",
+                "title_long_prefix": "나의",
+                "title_long": "{{전문}} 경력"
+            }
+        }
+    },
+
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "dateStart",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/pictures/codealpha.png",
+                    "faIcon": "fa-solid fa-briefcase",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 6
+                    },
+                    "dateEnd": {
+                        "year": 2026,
+                        "month": 7
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "{{Full-Stack Development}} Intern",
+                            "province": "Remote",
+                            "country": "India",
+                            "institution": "CodeAlpha",
+                            "text": "Worked as a [[Full-Stack Development Intern]], engineering scalable web applications using the MERN stack. Developed responsive user interfaces, architected RESTful APIs, implemented secure authentication and authorization workflows, and optimized backend operations while following industry-standard software engineering practices. Collaborated through Git-based workflows and gained hands-on experience in designing production-ready applications.",
+                            "list": [
+                                "Developed scalable MERN applications",
+                                "Designed RESTful APIs",
+                                "Implemented JWT Authentication",
+                                "Built CRUD-based backend services",
+                                "Optimized MongoDB database operations",
+                                "Collaborated using Git & GitHub"
+                            ],
+                            "tags": [
+                                "React.js",
+                                "Node.js",
+                                "Express.js",
+                                "MongoDB",
+                                "JWT",
+                                "REST APIs",
+                                "Git",
+                                "GitHub",
+                                "JavaScript",
+                                "Software Engineering"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+
+        {
+            "id": 2,
+            "component": "ArticleText",
+            "locales": {
+                "en": {
+                    "title": "{{What I Learned}}"
+                }
+            },
+            "settings": {},
+            "items": [
+                {
+                    "id": 1,
+                    "locales": {
+                        "en": {
+                            "text": "<p>This internship strengthened my understanding of <strong>production-grade software engineering</strong>, enabling me to build secure and scalable web applications while adhering to industry best practices.</p><p>I gained practical experience in <strong>backend architecture, RESTful API development, authentication & authorization, database design, version control, and collaborative software development</strong>. These experiences have significantly enhanced my ability to develop reliable, maintainable, and user-centric software solutions.</p>"
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -46,33 +46,36 @@
             },
             "items": [
                 {
-                    "id": 1,
-                    "date": { "year": 2024, "month": 5 },
-                    "preview": {
-                        "links": [
-                            { 
-                                "href": "https://www.instagram.com/samar.nitrr/", 
-                                "tooltipString": "visit_page", 
-                                "faIcon": "fa-brands fa-instagram" 
-                            },
-                            { 
-                                "href": "https://nitrr.ac.in/", 
-                                "tooltipString": "college_website", 
-                                "faIcon": "fa-solid fa-graduation-cap" 
-                            }
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Core Coordinator}} at Shaurya - Sports Committee",
-                            "province": "",
-                            "country": "Raipur, India",
-                            "institution": "MIT Academy of Engineering",
-                            "text": "Appointed as the {{Core Coordinator}} of Shaurya, the college’s biggest annual sports committee. Led event management, logistics, and cross-department coordination to organize large-scale intercollegiate tournaments promoting teamwork and sportsmanship."
-                        },
+    "id": 1,
+    "date": {
+        "year": 2025,
+        "month": 2
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://www.instagram.com/samar.nitrr/",
+                "tooltipString": "visit_page",
+                "faIcon": "fa-brands fa-instagram"
+            },
+            {
+                "href": "https://nitrr.ac.in/",
+                "tooltipString": "college_website",
+                "faIcon": "fa-solid fa-graduation-cap"
+            }
+        ],
+        "screenshots": [],
+        "screenshotsAspectRatio": "",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "{{Core Coordinator}} — Samar Sports Committee",
+            "province": "Chhattisgarh",
+            "country": "India",
+            "institution": "National Institute of Technology Raipur",
+            "text": "Led a team of six coordinators in organizing large-scale intercollegiate sporting events for over [[800+ participants]], managing logistics, scheduling, operations, and cross-functional coordination while strengthening leadership and project management skills."
+        },
                         "es": {
                             "title": "{{Coordinador Principal}} en Shaurya - Comité Deportivo",
                             "province": "",
@@ -98,25 +101,32 @@
                 },                
 
                 {
-                    "id": 2,
-                    "date": {"year": 2024, "month": 6},
-                    "preview": {
-                        "links": [
-                            {"href": "https://leetcode.com/u/ADITYA_Kale_/", "tooltipString": "open_profile", "faIcon": "fa-solid fa-user"},
-                            {"href": "https://github.com/Adityakale007", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Knight}} on LeetCode",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "LeetCode",
-                            "text": "Earned the {{Knight}} badge on LeetCode by solving 350+ problems across diverse topics, strengthening [[data structures]], [[algorithms]], and [[problem-solving]] expertise through consistent practice and contest participation."
-                        },
+    "id": 2,
+    "date": {
+        "year": 2026,
+        "month": 7
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://leetcode.com/u/ADITYA_Kale_/",
+                "tooltipString": "open_profile",
+                "faIcon": "fa-solid fa-user"
+            },
+            {"href": "https://github.com/Adityakale007", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
+        ],
+        "screenshots": ["images/pictures/Leetcode.png"],
+        "screenshotsAspectRatio": "16:9",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "{{Knight}} on LeetCode",
+            "province": "",
+            "country": "Global",
+            "institution": "LeetCode",
+            "text": "Earned the prestigious {{Knight}} rating while solving over [[700+ algorithmic problems]], demonstrating strong expertise in [[Data Structures]], [[Algorithms]], and competitive programming."
+        },
                         "es": {
                             "title": "{{Caballero}} en LeetCode",
                             "province": "",
@@ -142,25 +152,32 @@
                 },                
 
                 {
-                    "id": 3,
-                    "date": {"year": 2024, "month": 7},
-                    "preview": {
-                        "links": [
-                            {"href": "https://codeforces.com/profile/Adityakale007", "tooltipString": "open_profile", "faIcon": "fa-solid fa-user"},
-                            {"href": "https://github.com/Adityakale007", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{Apprentice}} on Codeforces",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "Codeforces",
-                            "text": "Achieved the {{Apprentice}} rating on Codeforces by actively participating in competitive contests, enhancing [[problem-solving]], [[algorithm design]], and [[time efficiency]] under real-world contest pressure."
-                        },
+    "id": 3,
+    "date": {
+        "year": 2026,
+        "month": 4
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://codeforces.com/profile/Adityakale007",
+                "tooltipString": "open_profile",
+                "faIcon": "fa-solid fa-user"
+            },
+            {"href": "https://github.com/Adityakale007", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
+        ],
+        "screenshots": ["images/pictures/CodeForces.png"],
+        "screenshotsAspectRatio": "16:9",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "{{Apprentice}} on Codeforces",
+            "province": "",
+            "country": "Global",
+            "institution": "Codeforces",
+            "text": "Achieved the {{Apprentice}} rating through consistent participation in rated contests, sharpening algorithmic thinking, optimization techniques, and competitive programming skills."
+        },
                         "es": {
                             "title": "{{Aprendiz}} en Codeforces",
                             "province": "",
@@ -186,26 +203,32 @@
                 },                        
 
                 {
-                    "id": 4,
-                    "date": {"year": 2024, "month": 8},
-                    "preview": {
-                        "links": [
-                            {"href": "https://www.codechef.com/users/lio_messssi_10", "tooltipString": "open_profile", "faIcon": "fa-solid fa-user"},
-                            {"href": "https://github.com/Adityakale007", "tooltipString": "see_on_github" , "faIcon": "fa-brands fa-github"}
-
-                        ],
-                        "screenshots": [],
-                        "screenshotsAspectRatio": "",
-                        "youtubeVideo": ""
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "{{3★ Rating}} on CodeChef",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "CodeChef",
-                            "text": "Achieved a {{3-Star (1759)}} rating on CodeChef through consistent participation in rated contests, solving 350+ problems across competitive platforms, and demonstrating strong [[problem-solving]], [[algorithmic thinking]], and [[time-bound coding]] skills."
-                        },
+    "id": 4,
+    "date": {
+        "year": 2026,
+        "month": 6
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://www.codechef.com/users/lio_messssi_10",
+                "tooltipString": "open_profile",
+                "faIcon": "fa-solid fa-user"
+            },
+            {"href": "https://github.com/Adityakale007", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"} 
+        ],
+        "screenshots": ["images/pictures/CodeChef.png"],
+        "screenshotsAspectRatio": "16:9",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "{{4★ Rating}} on CodeChef",
+            "province": "",
+            "country": "Global",
+            "institution": "CodeChef",
+            "text": "Attained a {{4-Star}} rating through consistent contest participation, showcasing advanced problem-solving ability, algorithmic proficiency, and efficient coding under competitive constraints."
+        },
                         "es": {
                             "title": "{{3★ Calificación}} en CodeChef",
                             "province": "",
@@ -242,73 +265,32 @@
             },
             "settings": {
                 "order_items_by": "id",
-                "order_items_sort": "desc"
+                "order_items_sort": "asc"
             },
             "items": [
+
                 {
                     "id": 1,
                     "img": "",
-                    "faIcon": "fa-solid fa-person-military-pointing",
-                    "faIconColors": {"bg": "#8B0000", "fill": "#EEE"},
-                    "date": {"year": 2025, "month": 1},
-                    "link": {"href": "", "tooltipString": "see_certification"},
-                    "locales": {
-                        "en": {
-                            "title": "{{Core Coordinator}}",
-                            "province": "Chhattisgarh",
-                            "country": "India",
-                            "institution": "Samar Sports Committee, NIT Raipur",
-                            "text": "Served as the Core Coordinator, where I formed a team to [[plan and execute]] intercollegiate tournaments with over [[1000+ participants]], successfully improving overall event efficiency.",
-                            "list": [],
-                            "tags": ["Leadership", "Team Management", "Event Planning", "Coordination"]
-                        },
-                        "es": {
-                            "title": "{{Coordinador Principal}}",
-                            "province": "Chhattisgarh",
-                            "country": "India",
-                            "institution": "Comité Deportivo Samar, NIT Raipur",
-                            "text": "Se desempeñó como Coordinador Principal, donde para planificar y ejecutar torneos interuniversitarios con más de [[300 participantes]], mejorando con éxito la eficiencia general del evento en.",
-                            "list": [],
-                            "tags": ["Liderazgo", "Gestión de Equipos", "Planificación de Eventos", "Coordinación"]
-                        },
-                        "fr": {
-                            "title": "{{Coordinateur Principal}}",
-                            "province": "Chhattisgarh",
-                            "country": "Inde",
-                            "institution": "Comité Sportif Samar, NIT Raipur",
-                            "text": "A servi en tant que Coordinateur Principal, où j'ai pour planifier et exécuter des tournois interuniversitaires avec plus de [[1000+ participants]], améliorant avec succès l'efficacité globale de l'événement.",
-                            "list": [],
-                            "tags": ["Leadership", "Gestion d'Équipe", "Planification d'Événements", "Coordination"]
-                        },
-                        "ko": {
-                            "title": "{{핵심 코디네이터}}",
-                            "province": "차티스가르",
-                            "country": "인도",
-                            "institution": "Samar 스포츠 위원회, NIT Raipur",
-                            "text": "핵심 코디네이터로 활동하며,하여 [[1000+명 이상의 참가자]]와 함께 대학 간 토너먼트를 계획 및 실행했고, 전반적인 행사 효율성을 향상시켰습니다.",
-                            "list": [],
-                            "tags": ["리더십", "팀 관리", "이벤트 기획", "조정"]
-                        }
-                    }
-                },
-
-                {
-                    "id": 4,
-                    "img": "",
                     "faIcon": "fa-solid fa-trophy",
                     "faIconColors": {"bg": "#1abc9c", "fill": "#ffffff"},
-                    "date": {"year": 2025, "month": 9, "day": 29},
+                    "date": {"year": 2025, "month": 10, "day": 29},
                     "link": {"href": "images/certificates/young_turks25_round_1_achievement.pdf", "tooltipString": "see_certification"},
                     "locales": {
                         "en": {
-                            "title": "{{Young Turks 25}} Round 1 Achievement",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "Young Turks 25",
-                            "text": "Achieved a performance score of **97.61** in Round 1 of {{Young Turks 25}}, demonstrating strong [[problem-solving]], [[critical thinking]], and [[competitive skills]].",
-                            "list": [],
-                            "tags": ["Competitive Assessment", "Achievement", "Problem Solving", "Young Turks 25"]
-                        },
+    "title": "{{Top 50 Winner}} - Naukri Campus Young Turks",
+    "province": "",
+    "country": "India",
+    "institution": "Naukri Campus",
+    "text": "Recognized among the {{Top 50 participants nationwide}} in the Young Turks hiring challenge for demonstrating exceptional [[problem-solving]], [[logical reasoning]], and [[software engineering aptitude]] through multiple competitive assessment rounds.",
+    "list": [],
+    "tags": [
+        "Top 50",
+        "Problem Solving",
+        "Software Engineering",
+        "National Competition"
+    ]
+},
                         "es": {
                             "title": "Logro en la Ronda 1 de {{Young Turks 25}}",
                             "province": "",
@@ -340,22 +322,28 @@
                 },                
 
                 {
-                    "id": 3,
+                    "id": 2,
                     "img": "",
-                    "faIcon": "fa-solid fa-code",
+                    "faIcon": "fa-solid fa-sitemap",
                     "faIconColors": {"bg": "#2c3e50", "fill": "#ecf0f1"},
                     "date": {"year": 2024, "month": 3},
                     "link": {"href": "images/certificates/Participation_Certificate.pdf", "tooltipString": "see_certification"},
                     "locales": {
                         "en": {
-                            "title": "{{CodeRush}} Participation",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "Devantra x Codeunia",
-                            "text": "Received a [[Certificate of Participation]] for the 6th Week of CodeRush, a collaborative initiative focusing on advancing [[practical coding]], [[problem-solving]], and [[continuous learning]].",
-                            "list": [],
-                            "tags": ["Competitive Programming", "Problem Solving", "Coding Initiative", "Devantra", "Codeunia"]
-                        },
+    "title": "{{Top 25 Finalist}} - Ctrl+Space National Hackathon",
+    "province": "",
+    "country": "India",
+    "institution": "Newton School of Technology x Quantique Metadata",
+    "text": "Selected among the {{Top 25 teams nationwide}} after designing and presenting an innovative software solution under strict time constraints, showcasing strong [[software engineering]], [[team collaboration]], and [[rapid prototyping]] skills.",
+    "list": [],
+    "tags": [
+        "Hackathon",
+        "Top 25",
+        "Innovation",
+        "Software Engineering",
+        "Teamwork"
+    ]
+},
                         "es": {
                             "title": "Participación en {{CodeRush}}",
                             "province": "",
@@ -387,7 +375,7 @@
                 },
 
                 {
-                    "id": 4,
+                    "id": 3,
                     "img": "",
                     "faIcon": "fa-solid fa-laptop-code",
                     "faIconColors": {"bg": "#3776AB", "fill": "#FFD43B"},
@@ -395,14 +383,20 @@
                     "link": {"href": "https://courses.cognitiveclass.ai/certificates/d8ad3d4694ab4ce799018f4f20785c43", "tooltipString": "see_certification"},
                     "locales": {
                         "en": {
-                            "title": "{{Python 101 for Data Science}}",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "IBM Cognitive Class",
-                            "text": "Completed a foundational course, [[Python 101 for Data Science]], covering essential programming concepts, data types, and the use of key libraries like [[NumPy]] and [[Pandas]] for practical data manipulation and analysis.",
-                            "list": [],
-                            "tags": ["Python", "Data Science", "NumPy", "Pandas", "IBM"]
-                        },
+    "title": "{{Python 101 for Data Science}}",
+    "province": "",
+    "country": "Remote",
+    "institution": "IBM Cognitive Class",
+    "text": "Completed IBM's {{Python 101 for Data Science}} certification, strengthening proficiency in Python programming, data structures, control flow, and essential libraries including [[NumPy]] and [[Pandas]] for data analysis.",
+    "list": [],
+    "tags": [
+        "Python",
+        "IBM",
+        "NumPy",
+        "Pandas",
+        "Programming"
+    ]
+},
                         "es": {
                             "title": "{{Python 101 para Ciencia de Datos}}",
                             "province": "",
@@ -434,7 +428,7 @@
                 },
 
                 {
-                    "id": 5,
+                    "id": 4,
                     "img": "",
                     "faIcon": "fa-solid fa-database",
                     "faIconColors": {"bg": "#47A248", "fill": "#EEE"},
@@ -442,14 +436,20 @@
                     "link": {"href": "https://courses.cognitiveclass.ai/certificates/1389b28310fe4525b8199289fe0ccbcb", "tooltipString": "see_certification"},
                     "locales": {
                         "en": {
-                            "title": "{{SQL and Relational Databases 101}}",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "IBM Cognitive Class",
-                            "text": "Completed a foundational certification course covering [[SQL and Relational Databases fundamentals]] and key concepts of data manipulation and management, as part of the IBM Cognitive Class program.",
-                            "list": [],
-                            "tags": ["SQL", "Relational Databases", "DBMS", "IBM", "Data Management"]
-                        },
+    "title": "{{SQL & Relational Databases 101}}",
+    "province": "",
+    "country": "Remote",
+    "institution": "IBM Cognitive Class",
+    "text": "Successfully completed IBM's {{SQL & Relational Databases 101}} certification, developing a solid understanding of relational database design, SQL querying, normalization, and data management principles.",
+    "list": [],
+    "tags": [
+        "SQL",
+        "Relational Databases",
+        "DBMS",
+        "IBM",
+        "Data Management"
+    ]
+},
                         "es": {
                             "title": "{{SQL y Bases de Datos Relacionales 101}}",
                             "province": "",
@@ -478,7 +478,408 @@
                             "tags": ["SQL", "관계형 데이터베이스", "DBMS", "IBM", "데이터 관리"]
                         }
                     }
-                }
+                },
+                {
+                    "id": 5,
+                    "img": "",
+                    "faIcon": "fa-solid fa-person-military-pointing",
+                    "faIconColors": {"bg": "#8B0000", "fill": "#EEE"},
+                    "date": {"year": 2024, "month": 11},
+                    "link": {"href": "", "tooltipString": "see_certification"},
+                    "locales": {
+                        "en": {
+    "title": "{{Core Coordinator}}",
+    "province": "Chhattisgarh",
+    "country": "India",
+    "institution": "Samar Sports Committee, NIT Raipur",
+    "text": "Served as the {{Core Coordinator}} of NIT Raipur's flagship sports committee, leading a team to successfully organize large-scale intercollegiate tournaments involving over [[1000+ participants]]. Managed event operations, logistics, sponsorship coordination, and cross-functional execution while strengthening leadership and project management capabilities.",
+    "list": [],
+    "tags": [
+        "Leadership",
+        "Project Management",
+        "Team Coordination",
+        "Event Operations"
+    ]
+},
+                        "es": {
+                            "title": "{{Coordinador Principal}}",
+                            "province": "Chhattisgarh",
+                            "country": "India",
+                            "institution": "Comité Deportivo Samar, NIT Raipur",
+                            "text": "Se desempeñó como Coordinador Principal, donde para planificar y ejecutar torneos interuniversitarios con más de [[300 participantes]], mejorando con éxito la eficiencia general del evento en.",
+                            "list": [],
+                            "tags": ["Liderazgo", "Gestión de Equipos", "Planificación de Eventos", "Coordinación"]
+                        },
+                        "fr": {
+                            "title": "{{Coordinateur Principal}}",
+                            "province": "Chhattisgarh",
+                            "country": "Inde",
+                            "institution": "Comité Sportif Samar, NIT Raipur",
+                            "text": "A servi en tant que Coordinateur Principal, où j'ai pour planifier et exécuter des tournois interuniversitaires avec plus de [[1000+ participants]], améliorant avec succès l'efficacité globale de l'événement.",
+                            "list": [],
+                            "tags": ["Leadership", "Gestion d'Équipe", "Planification d'Événements", "Coordination"]
+                        },
+                        "ko": {
+                            "title": "{{핵심 코디네이터}}",
+                            "province": "차티스가르",
+                            "country": "인도",
+                            "institution": "Samar 스포츠 위원회, NIT Raipur",
+                            "text": "핵심 코디네이터로 활동하며,하여 [[1000+명 이상의 참가자]]와 함께 대학 간 토너먼트를 계획 및 실행했고, 전반적인 행사 효율성을 향상시켰습니다.",
+                            "list": [],
+                            "tags": ["리더십", "팀 관리", "이벤트 기획", "조정"]
+                        }
+                    }
+                },
+                {
+    "id": 6,
+    "img": "",
+    "faIcon": "fa-solid fa-robot",
+    "faIconColors": {
+        "bg": "#6C63FF",
+        "fill": "#FFF"
+    },
+    "date": {
+        "year": 2025,
+        "month": 9
+    },
+    "link": {
+        "href": "images/certificates/A2HACKFEST.pdf",
+        "tooltipString": "see_certification"
+    },
+    "locales": {
+        "en": {
+            "title": "{{A2HACKFEST}} Participation",
+            "province": "",
+            "country": "India",
+            "institution": "AugmentAppz",
+            "text": "Participated in {{A2HACKFEST - 'Ideas that Hack. AI Agents that Build.'}}, exploring modern [[Generative AI]], [[AI Agents]], and [[No-Code/Low-Code]] application development on the qRaptor platform.",
+            "list": [],
+            "tags": [
+                "AI",
+                "Generative AI",
+                "Hackathon",
+                "Innovation",
+                "qRaptor"
+            ]
+        },
+        "es": {
+            "title": "Participación en {{A2HACKFEST}}",
+            "province": "",
+            "country": "India",
+            "institution": "AugmentAppz",
+            "text": "Participó en {{A2HACKFEST}}, explorando [[IA Generativa]], [[Agentes de IA]] y el desarrollo de aplicaciones [[No-Code/Low-Code]].",
+            "list": [],
+            "tags": [
+                "IA",
+                "Hackathon",
+                "Innovación"
+            ]
+        },
+        "fr": {
+            "title": "Participation à {{A2HACKFEST}}",
+            "province": "",
+            "country": "Inde",
+            "institution": "AugmentAppz",
+            "text": "Participation à {{A2HACKFEST}}, en explorant l'[[IA Générative]], les [[Agents IA]] et le développement [[No-Code/Low-Code]].",
+            "list": [],
+            "tags": [
+                "IA",
+                "Hackathon",
+                "Innovation"
+            ]
+        },
+        "ko": {
+            "title": "{{A2HACKFEST}} 참가",
+            "province": "",
+            "country": "인도",
+            "institution": "AugmentAppz",
+            "text": "{{A2HACKFEST}}에 참가하여 [[생성형 AI]], [[AI 에이전트]], [[노코드/로우코드]] 플랫폼 개발을 경험했습니다.",
+            "list": [],
+            "tags": [
+                "AI",
+                "해커톤",
+                "혁신"
+            ]
+        }
+    }
+},{
+    "id": 7,
+    "img": "",
+    "faIcon": "fa-solid fa-brain",
+    "faIconColors": {
+        "bg": "#0F766E",
+        "fill": "#FFF"
+    },
+    "date": {
+        "year": 2025,
+        "month": 9
+    },
+    "link": {
+        "href": "images/certificates/PuchAIHackathon.pdf",
+        "tooltipString": "see_certification"
+    },
+    "locales": {
+        "en": {
+            "title": "{{Puch AI Hackathon}}",
+            "province": "",
+            "country": "India",
+            "institution": "PuchAI",
+            "text": "Participated in the {{Puch AI Hackathon}}, collaborating on innovative AI-driven solutions while strengthening practical skills in [[Artificial Intelligence]], [[problem-solving]], and rapid software prototyping.",
+            "list": [],
+            "tags": [
+                "AI",
+                "Hackathon",
+                "Innovation",
+                "Software Engineering"
+            ]
+        },
+        "es": {
+            "title": "{{Puch AI Hackathon}}",
+            "province": "",
+            "country": "India",
+            "institution": "PuchAI",
+            "text": "Participó en el {{Puch AI Hackathon}}, desarrollando soluciones impulsadas por IA y fortaleciendo habilidades de resolución de problemas.",
+            "list": [],
+            "tags": [
+                "IA",
+                "Hackathon",
+                "Innovación"
+            ]
+        },
+        "fr": {
+            "title": "{{Puch AI Hackathon}}",
+            "province": "",
+            "country": "Inde",
+            "institution": "PuchAI",
+            "text": "Participation au {{Puch AI Hackathon}}, avec un accent sur les solutions basées sur l'IA et le prototypage rapide.",
+            "list": [],
+            "tags": [
+                "IA",
+                "Hackathon",
+                "Innovation"
+            ]
+        },
+        "ko": {
+            "title": "{{Puch AI Hackathon}}",
+            "province": "",
+            "country": "인도",
+            "institution": "PuchAI",
+            "text": "{{Puch AI Hackathon}}에 참가하여 AI 기반 솔루션 개발과 빠른 프로토타이핑 경험을 쌓았습니다.",
+            "list": [],
+            "tags": [
+                "AI",
+                "해커톤",
+                "혁신"
+            ]
+        }
+    }
+},
+{
+    "id": 8,
+    "img": "",
+    "faIcon": "fa-solid fa-industry",
+    "faIconColors": {
+        "bg": "#D32F2F",
+        "fill": "#FFF"
+    },
+    "date": {
+        "year": 2025,
+        "month": 9
+    },
+    "link": {
+        "href": "images/certificates/HPPowerLab.pdf",
+        "tooltipString": "see_certification"
+    },
+    "locales": {
+        "en": {
+            "title": "{{HP Power Lab 2.0}}",
+            "province": "",
+            "country": "India",
+            "institution": "Hindustan Petroleum Corporation Ltd.",
+            "text": "Successfully participated in the {{HP Power Lab 2.0}} online assessment, demonstrating analytical thinking and problem-solving abilities in a national technical competition.",
+            "list": [],
+            "tags": [
+                "Assessment",
+                "Engineering",
+                "Problem Solving",
+                "HPCL"
+            ]
+        },
+        "es": {
+            "title": "{{HP Power Lab 2.0}}",
+            "province": "",
+            "country": "India",
+            "institution": "HPCL",
+            "text": "Participó con éxito en la evaluación nacional {{HP Power Lab 2.0}}.",
+            "list": [],
+            "tags": [
+                "Evaluación",
+                "Ingeniería"
+            ]
+        },
+        "fr": {
+            "title": "{{HP Power Lab 2.0}}",
+            "province": "",
+            "country": "Inde",
+            "institution": "HPCL",
+            "text": "Participation réussie à l'évaluation nationale {{HP Power Lab 2.0}}.",
+            "list": [],
+            "tags": [
+                "Évaluation",
+                "Ingénierie"
+            ]
+        },
+        "ko": {
+            "title": "{{HP Power Lab 2.0}}",
+            "province": "",
+            "country": "인도",
+            "institution": "HPCL",
+            "text": "{{HP Power Lab 2.0}} 온라인 평가에 성공적으로 참가하여 문제 해결 역량을 입증했습니다.",
+            "list": [],
+            "tags": [
+                "평가",
+                "엔지니어링"
+            ]
+        }
+    }
+},
+{
+    "id": 9,
+    "img": "",
+    "faIcon": "fa-solid fa-lightbulb",
+    "faIconColors": {
+        "bg": "#1565C0",
+        "fill": "#FFF"
+    },
+    "date": {
+        "year": 2025,
+        "month": 9
+    },
+    "link": {
+        "href": "images/certificates/TataCrucible.pdf",
+        "tooltipString": "see_certification"
+    },
+    "locales": {
+        "en": {
+            "title": "{{TATA Crucible Campus Quiz 2025}}",
+            "province": "",
+            "country": "India",
+            "institution": "Tata Group",
+            "text": "Participated in {{TATA Crucible Campus Quiz 2025}}, one of India's premier business quiz competitions, enhancing analytical reasoning, business awareness, and decision-making skills.",
+            "list": [],
+            "tags": [
+                "Business Quiz",
+                "Analytical Thinking",
+                "Tata"
+            ]
+        },
+        "es": {
+            "title": "{{TATA Crucible Campus Quiz 2025}}",
+            "province": "",
+            "country": "India",
+            "institution": "Tata Group",
+            "text": "Participó en {{TATA Crucible Campus Quiz 2025}}, fortaleciendo el razonamiento analítico y el conocimiento empresarial.",
+            "list": [],
+            "tags": [
+                "Quiz",
+                "Tata"
+            ]
+        },
+        "fr": {
+            "title": "{{TATA Crucible Campus Quiz 2025}}",
+            "province": "",
+            "country": "Inde",
+            "institution": "Tata Group",
+            "text": "Participation au {{TATA Crucible Campus Quiz 2025}}, développant le raisonnement analytique et la culture d'entreprise.",
+            "list": [],
+            "tags": [
+                "Quiz",
+                "Tata"
+            ]
+        },
+        "ko": {
+            "title": "{{TATA Crucible Campus Quiz 2025}}",
+            "province": "",
+            "country": "인도",
+            "institution": "Tata Group",
+            "text": "{{TATA Crucible Campus Quiz 2025}}에 참가하여 분석적 사고와 비즈니스 이해를 향상시켰습니다.",
+            "list": [],
+            "tags": [
+                "퀴즈",
+                "Tata"
+            ]
+        }
+    }
+},
+{
+    "id": 10,
+    "img": "",
+    "faIcon": "fa-solid fa-building",
+    "faIconColors": {
+        "bg": "#005BAC",
+        "fill": "#FFF"
+    },
+    "date": {
+        "year": 2025,
+        "month": 9
+    },
+    "link": {
+        "href": "images/certificates/TataImaginationChallenge.pdf",
+        "tooltipString": "see_certification"
+    },
+    "locales": {
+        "en": {
+            "title": "{{Tata Imagination Challenge 2025}}",
+            "province": "",
+            "country": "India",
+            "institution": "Tata Group",
+            "text": "Participated in the {{Tata Imagination Challenge 2025}}, applying analytical thinking, business acumen, and strategic reasoning in a national-level innovation challenge.",
+            "list": [],
+            "tags": [
+                "Innovation",
+                "Business",
+                "Competition",
+                "Tata"
+            ]
+        },
+        "es": {
+            "title": "{{Tata Imagination Challenge 2025}}",
+            "province": "",
+            "country": "India",
+            "institution": "Tata Group",
+            "text": "Participó en el {{Tata Imagination Challenge 2025}}, fortaleciendo el pensamiento estratégico y la innovación.",
+            "list": [],
+            "tags": [
+                "Innovación",
+                "Tata"
+            ]
+        },
+        "fr": {
+            "title": "{{Tata Imagination Challenge 2025}}",
+            "province": "",
+            "country": "Inde",
+            "institution": "Tata Group",
+            "text": "Participation au {{Tata Imagination Challenge 2025}}, mettant en avant le raisonnement stratégique et l'innovation.",
+            "list": [],
+            "tags": [
+                "Innovation",
+                "Tata"
+            ]
+        },
+        "ko": {
+            "title": "{{Tata Imagination Challenge 2025}}",
+            "province": "",
+            "country": "인도",
+            "institution": "Tata Group",
+            "text": "{{Tata Imagination Challenge 2025}}에 참가하여 전략적 사고와 혁신 역량을 강화했습니다.",
+            "list": [],
+            "tags": [
+                "혁신",
+                "Tata"
+            ]
+        }
+    }
+}
             ]
         }
     ]

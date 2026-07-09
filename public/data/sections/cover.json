@@ -87,7 +87,7 @@
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "text": "<p>I'm a <strong>{{full-stack developer}}</strong> with a strong foundation in both frontend and backend technologies. I specialize in building responsive and efficient web applications using <strong>ReactJS, Node.js, Express.js, Tailwind CSS, and MongoDB</strong>.</p><p>Alongside my web development expertise, I have solid programming experience in <strong>C++, Python, and Java</strong>, which enhances my problem-solving and algorithmic thinking abilities.</p><p>This diverse skill set allows me to adapt quickly to different challenges — whether it's designing intuitive user interfaces, developing secure APIs, or optimizing overall system performance.</p><p>I look forward to collaborate <strong>{{with you!}}</strong></p>"
+                            "text": "<p>I'm a <strong>{{full-stack software engineer}}</strong> with expertise in architecting scalable frontend and backend solutions. I specialize in building responsive, high-performance applications using <strong>React.js, Node.js, Express.js, Tailwind CSS, MongoDB, and Redis</strong>.</p><p>Beyond web development, I possess strong programming proficiency in <strong>C++, Java, and Python</strong>, complemented by a solid foundation in data structures, algorithms, and system design.</p><p>This diverse technical expertise enables me to engineer intuitive user experiences, develop secure and scalable backend systems, and deliver reliable software with performance and maintainability at its core.</p><p>I look forward to building something <strong>{{exceptional with you!}}</strong></p>"
                         },
                         "es": {
                            "text": "<p>Soy un <strong>{{desarrollador full-stack}}</strong> con una base sólida tanto en tecnologías de frontend como de backend. Me especializo en crear aplicaciones web receptivas y eficientes utilizando <strong>ReactJS, Node.js, Express.js, Tailwind CSS y MongoDB</strong>.</p><p>Junto con mi experiencia en desarrollo web, tengo una sólida formación en programación con <strong>C++, Python y Java</strong>, lo que mejora mis habilidades de resolución de problemas y pensamiento algorítmico.</p><p>Este conjunto de habilidades diverso me permite adaptarme rápidamente a diferentes desafíos, ya sea diseñando interfaces de usuario intuitivas, desarrollando API seguras o optimizando el rendimiento general del sistema.</p><p>Espero poder colaborar <strong>{{contigo!}}</strong></p>"
@@ -106,171 +106,215 @@
        
 
         {
-            "id": 4,
-            "component": "ArticleInfoList",
-            "settings": {
-                "order_items_by": "id",
-                "order_items_sort": "asc"
+    "id": 4,
+    "component": "ArticleInfoList",
+    "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+    },
+    "locales": {
+        "en": {
+            "title": "Personal {{interests}}"
+        },
+        "es": {
+            "title": "Intereses {{personales}}"
+        },
+        "fr": {
+            "title": "Intérêts {{personnels}}"
+        },
+        "ko": {
+            "title": "개인 {{관심사}}"
+        }
+    },
+    "items": [
+        {
+            "id": 1,
+            "faIcon": "fa-solid fa-laptop-code",
+            "faIconColors": {
+                "bg": "",
+                "fill": ""
+            },
+            "label": null,
+            "link": {
+                "href": null,
+                "tooltipString": null
             },
             "locales": {
-                "en": {"title": "Personal {{interests}}"},
-                "es": {"title": "Intereses {{personales}}"},
-                "fr": {"title": "Intérêts {{personnels}}"},
-                "ko": {"title": "개인 {{관심사}}"}
+                "en": {
+                    "title": "{{Competitive Programming}} & Algorithms",
+                    "text": "Passionate about solving algorithmic challenges and strengthening problem-solving skills through competitive programming and advanced Data Structures & Algorithms."
+                },
+                "es": {
+                    "title": "{{Programación Competitiva}} y Algoritmos",
+                    "text": "Apasionado por resolver desafíos algorítmicos y fortalecer las habilidades de resolución de problemas mediante programación competitiva."
+                },
+                "fr": {
+                    "title": "{{Programmation Compétitive}} & Algorithmes",
+                    "text": "Passionné par les défis algorithmiques et le renforcement des compétences en résolution de problèmes grâce à la programmation compétitive."
+                },
+                "ko": {
+                    "title": "{{경쟁 프로그래밍}} 및 알고리즘",
+                    "text": "경쟁 프로그래밍과 자료구조·알고리즘을 통해 문제 해결 능력을 꾸준히 향상시키고 있습니다."
+                }
+            }
+        },
+        {
+            "id": 2,
+            "faIcon": "fa-solid fa-server",
+            "faIconColors": {
+                "bg": "",
+                "fill": ""
             },
-            "items": [
-                {
-                    "id": 1,
-                    "faIcon": "fa-solid fa-laptop-code",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "label": null,
-                    "link": {"href": null, "tooltipString": null},
-                    "locales": {
-                        "en": {
-                            "title": "{{Software Development}} & Problem Solving",
-                            "text": "Enjoy solving algorithmic challenges on platforms like LeetCode and CodeChef to strengthen logic and coding efficiency."
-                        },
-                        "es": {
-                            "title": "{{Desarrollo de Software}} y Resolución de Problemas",
-                            "text": "Disfruto resolviendo desafíos algorítmicos en plataformas como LeetCode y CodeChef para mejorar la lógica y la eficiencia en la programación."
-                        },
-                        "fr": {
-                            "title": "{{Développement Logiciel}} & Résolution de Problèmes",
-                            "text": "J'aime résoudre des défis algorithmiques sur des plateformes comme LeetCode et CodeChef pour renforcer la logique et l'efficacité du code."
-                        },
-                        "ko": {
-                            "title": "{{소프트웨어 개발}} 및 문제 해결",
-                            "text": "LeetCode와 CodeChef와 같은 플랫폼에서 알고리즘 문제를 풀며 논리력과 코딩 효율성을 향상시키는 것을 즐깁니다."
-                        }
-                    }
+            "label": null,
+            "link": {
+                "href": null,
+                "tooltipString": null
+            },
+            "locales": {
+                "en": {
+                    "title": "{{Scalable Systems}} & Backend Engineering",
+                    "text": "Enthusiastic about designing scalable backend architectures, distributed systems, real-time applications, and high-performance APIs."
                 },
-                {
-                    "id": 2,
-                    "faIcon": "fa-solid fa-palette",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "label": null,
-                    "link": {"href": null, "tooltipString": null},
-                    "locales": {
-                        "en": {
-                            "title": "Web & {{Technologies}}",
-                            "text": "Passionate about experimenting with modern frameworks and improving full-stack development skills."
-                        },
-                        "es": {
-                            "title": "Web y {{Tecnologías}}",
-                            "text": "Apasionado por experimentar con frameworks modernos y mejorar habilidades de desarrollo full-stack."
-                        },
-                        "fr": {
-                            "title": "Web & {{Technologies}}",
-                            "text": "Passionné par l'expérimentation avec des frameworks modernes et l'amélioration des compétences en développement full-stack."
-                        },
-                        "ko": {
-                            "title": "웹 및 {{기술}}",
-                            "text": "최신 프레임워크를 실험하고 풀스택 개발 기술을 향상시키는 것에 열정을 가지고 있습니다."
-                        }
-                    }
+                "es": {
+                    "title": "{{Sistemas Escalables}} y Backend",
+                    "text": "Interesado en diseñar arquitecturas backend escalables, sistemas distribuidos y APIs de alto rendimiento."
                 },
-                {
-                    "id": 3,
-                    "faIcon": "fa-solid fa-chart-line",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "label": null,
-                    "link": {"href": null, "tooltipString": null},
-                    "locales": {
-                        "en": {
-                            "title": "{{Investing}} & Finance",
-                            "text": "Learning the basics of stocks and personal finance."
-                        },
-                        "es": {
-                            "title": "{{Inversión}} y Finanzas",
-                            "text": "Aprendiendo los conceptos básicos de acciones y finanzas personales."
-                        },
-                        "fr": {
-                            "title": "{{Investissement}} & Finance",
-                            "text": "Apprendre les bases des actions et des finances personnelles."
-                        },
-                        "ko": {
-                            "title": "{{투자}} 및 금융",
-                            "text": "주식과 개인 재정의 기초를 배우고 있습니다."
-                        }
-                    }
+                "fr": {
+                    "title": "{{Systèmes Évolutifs}} & Backend",
+                    "text": "Passionné par les architectures backend évolutives, les systèmes distribués et les API performantes."
                 },
-                {
-                    "id": 4,
-                    "faIcon": "fa-solid fa-code-branch",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "label": null,
-                    "link": {"href": null, "tooltipString": null},
-                    "locales": {
-                        "en": {
-                            "title": "Open Source & {{DevOps}}",
-                            "text": "Interested in contributing to open-source projects and learning deployment automation tools like Jenkins and Docker."
-                        },
-                        "es": {
-                            "title": "Código Abierto y {{DevOps}}",
-                            "text": "Interesado en contribuir a proyectos de código abierto y aprender herramientas de automatización de despliegue como Jenkins y Docker."
-                        },
-                        "fr": {
-                            "title": "Open Source & {{DevOps}}",
-                            "text": "Intéressé par la contribution à des projets open-source et l'apprentissage d'outils d'automatisation de déploiement comme Jenkins et Docker."
-                        },
-                        "ko": {
-                            "title": "오픈소스 및 {{DevOps}}",
-                            "text": "오픈소스 프로젝트에 기여하고 Jenkins, Docker와 같은 배포 자동화 도구를 배우는 데 관심이 있습니다."
-                        }
-                    }
+                "ko": {
+                    "title": "{{확장 가능한 시스템}} 및 백엔드",
+                    "text": "확장 가능한 백엔드 아키텍처와 분산 시스템, 고성능 API 설계에 관심이 있습니다."
+                }
+            }
+        },
+        {
+            "id": 3,
+            "faIcon": "fa-solid fa-brain",
+            "faIconColors": {
+                "bg": "",
+                "fill": ""
+            },
+            "label": null,
+            "link": {
+                "href": null,
+                "tooltipString": null
+            },
+            "locales": {
+                "en": {
+                    "title": "{{Artificial Intelligence}} & Emerging Technologies",
+                    "text": "Exploring Generative AI, intelligent developer tools, and AI-powered applications to create impactful software solutions."
                 },
-                {
-                    "id": 5,
-                    "faIcon": "fa-solid fa-dumbbell",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "label": null,
-                    "link": {"href": null, "tooltipString": null},
-                    "locales": {
-                        "en": {
-                            "title": "{{Fitness}} & Sports",
-                            "text": "Balancing academics and coding with sports and fitness activities for discipline and mental clarity."
-                        },
-                        "es": {
-                            "title": "{{Fitness}} y Deportes",
-                            "text": "Equilibrando estudios y programación con actividades deportivas y de fitness para disciplina y claridad mental."
-                        },
-                        "fr": {
-                            "title": "{{Fitness}} & Sports",
-                            "text": "Équilibrer études et codage avec des activités sportives pour la discipline et la clarté mentale."
-                        },
-                        "ko": {
-                            "title": "{{피트니스}} 및 스포츠",
-                            "text": "학업과 코딩을 스포츠 및 피트니스 활동과 균형 있게 유지하여 규율과 정신적 명확성을 유지합니다."
-                        }
-                    }
+                "es": {
+                    "title": "{{Inteligencia Artificial}} y Tecnologías",
+                    "text": "Explorando IA generativa y aplicaciones inteligentes para desarrollar soluciones de software innovadoras."
                 },
-                {
-                    "id": 6,
-                    "faIcon": "fa-solid fa-robot",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "label": null,
-                    "link": {"href": null, "tooltipString": null},
-                    "locales": {
-                        "en": {
-                            "title": "AI & {{Machine Learning}}",
-                            "text": "Exploring the potential of generative AI and data-driven technologies to build intelligent, scalable solutions."
-                        },
-                        "es": {
-                            "title": "IA y {{Aprendizaje Automático}}",
-                            "text": "Explorando el potencial de la IA generativa y las tecnologías basadas en datos para crear soluciones inteligentes y escalables."
-                        },
-                        "fr": {
-                            "title": "IA & {{Apprentissage Automatique}}",
-                            "text": "Explorer le potentiel de l'IA générative et des technologies basées sur les données pour créer des solutions intelligentes et évolutives."
-                        },
-                        "ko": {
-                            "title": "AI 및 {{머신러닝}}",
-                            "text": "지능적이고 확장 가능한 솔루션을 구축하기 위해 생성형 AI와 데이터 기반 기술의 잠재력을 탐험하기."
-                        }
-                    }
-                }                
-            ]
+                "fr": {
+                    "title": "{{Intelligence Artificielle}} & Technologies",
+                    "text": "Explorer l'IA générative et les applications intelligentes afin de concevoir des solutions logicielles innovantes."
+                },
+                "ko": {
+                    "title": "{{인공지능}} 및 신기술",
+                    "text": "생성형 AI와 지능형 애플리케이션을 탐구하며 혁신적인 소프트웨어를 개발하고 있습니다."
+                }
+            }
+        },
+        {
+            "id": 4,
+            "faIcon": "fa-solid fa-code-branch",
+            "faIconColors": {
+                "bg": "",
+                "fill": ""
+            },
+            "label": null,
+            "link": {
+                "href": null,
+                "tooltipString": null
+            },
+            "locales": {
+                "en": {
+                    "title": "{{Cloud}} & DevOps",
+                    "text": "Continuously learning containerization, CI/CD workflows, and modern deployment practices using Docker, Jenkins, and cloud-native technologies."
+                },
+                "es": {
+                    "title": "{{Cloud}} y DevOps",
+                    "text": "Aprendiendo continuamente Docker, Jenkins, CI/CD y prácticas modernas de despliegue."
+                },
+                "fr": {
+                    "title": "{{Cloud}} & DevOps",
+                    "text": "Approfondir Docker, Jenkins, les pipelines CI/CD et les technologies cloud modernes."
+                },
+                "ko": {
+                    "title": "{{클라우드}} 및 DevOps",
+                    "text": "Docker, Jenkins, CI/CD 및 최신 클라우드 기술을 지속적으로 학습하고 있습니다."
+                }
+            }
+        },
+        {
+            "id": 5,
+            "faIcon": "fa-solid fa-trophy",
+            "faIconColors": {
+                "bg": "",
+                "fill": ""
+            },
+            "label": null,
+            "link": {
+                "href": null,
+                "tooltipString": null
+            },
+            "locales": {
+                "en": {
+                    "title": "{{Leadership}} & Teamwork",
+                    "text": "Enjoy leading collaborative initiatives, organizing large-scale events, and working with diverse teams to deliver meaningful outcomes."
+                },
+                "es": {
+                    "title": "{{Liderazgo}} y Trabajo en Equipo",
+                    "text": "Disfruto liderando iniciativas colaborativas y trabajando en equipos diversos para alcanzar objetivos comunes."
+                },
+                "fr": {
+                    "title": "{{Leadership}} & Travail d'Équipe",
+                    "text": "J'apprécie diriger des initiatives collaboratives et travailler avec des équipes diverses."
+                },
+                "ko": {
+                    "title": "{{리더십}} 및 협업",
+                    "text": "협업 프로젝트를 이끌고 다양한 팀과 함께 의미 있는 결과를 만들어가는 것을 즐깁니다."
+                }
+            }
+        },
+        {
+            "id": 6,
+            "faIcon": "fa-solid fa-futbol",
+            "faIconColors": {
+                "bg": "",
+                "fill": ""
+            },
+            "label": null,
+            "link": {
+                "href": null,
+                "tooltipString": null
+            },
+            "locales": {
+                "en": {
+                    "title": "{{Sports}} & Personal Growth",
+                    "text": "A firm believer that sports cultivate discipline, resilience, and leadership—qualities that translate directly into high-performing engineering teams."
+                },
+                "es": {
+                    "title": "{{Deportes}} y Crecimiento Personal",
+                    "text": "Creo que el deporte desarrolla disciplina, resiliencia y liderazgo aplicables al ámbito profesional."
+                },
+                "fr": {
+                    "title": "{{Sport}} & Développement Personnel",
+                    "text": "Le sport développe la discipline, la résilience et le leadership, des qualités essentielles en ingénierie."
+                },
+                "ko": {
+                    "title": "{{스포츠}} 및 자기계발",
+                    "text": "스포츠는 규율, 회복력, 리더십을 길러 뛰어난 엔지니어링 팀워크로 이어진다고 믿습니다."
+                }
+            }
         }
+    ]
+}
         
     ]
 }

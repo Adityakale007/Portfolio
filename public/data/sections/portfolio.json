@@ -37,27 +37,31 @@
                         "en": {
                             "category_all": "All",
                             "category_web": "Web",
-                            "category_language": "C++/C"
+                            "category_language": "C++/C",
+                            "category_mobile":"Mobile"
                         },
                         "es": {
                             "category_all": "Todo",
                             "category_web": "Web",
-                            "category_language": "C++"
+                            "category_language": "C++",
+                            "category_mobile":"Mobile"
                         },
                         "fr": {
                             "category_all": "Tout",
                             "category_web": "Web",
-                            "category_language": "C++"
+                            "category_language": "C++",
+                            "category_mobile":"Mobile"
                         },
                         "ko": {
                             "category_all": "모두",
                             "category_web": "웹",
-                            "category_language": "C++"
+                            "category_language": "C++",
+                            "category_mobile":"Mobile"
                         }
                     },
 
             "settings": {
-                "categorize_by": ["category_web", "category_language"],
+                "categorize_by": ["category_web", "category_language","category_mobile"],
                 "order_items_by": "id",
                 "order_items_sort": "asc"
             },
@@ -107,7 +111,170 @@
                     }
                 },
                 {
-                    "id": 2,
+    "id": 2,
+    "categoryId": "category_web",
+    "img": "images/pictures/for_22.png",
+    "faIcon": "",
+    "faIconColors": {
+        "bg": "",
+        "fill": ""
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://github.com/Adityakale007/Axion",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+            },
+            {
+                "href": "https://axion-workspace.vercel.app",
+                "tooltipString": "see_project",
+                "faIcon": "fa-solid fa-globe"
+            }
+        ],
+        "screenshots": [
+            "images/pictures/22_1.png",
+            "images/pictures/22_2.png",
+            "images/pictures/22_3.png",
+            "images/pictures/22_4.png"
+        ],
+        "screenshotsAspectRatio": "16:9",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "Axion - Real-Time Collaborative Coding Workspace",
+            "text": "A high-performance <b>real-time collaborative coding platform</b> engineered for <b>DSA practice, mock interviews, and technical mentoring</b>. Built with <b>React, Node.js, Socket.IO, MongoDB, Judge0, and AI integration</b>, it delivers synchronized code editing, multi-language execution, AI-powered solution analysis, collaborative interview workflows, and seamless problem imports from <b>LeetCode</b> and <b>Codeforces</b>.",
+            "tags": [
+                "React",
+                "Socket.IO",
+                "Node.js",
+                "MongoDB",
+                "Judge0",
+                "AI",
+                "CodeMirror",
+                "Real-Time"
+            ]
+        },
+        "es": {
+            "title": "Axion - Espacio Colaborativo de Programación en Tiempo Real",
+            "text": "Una plataforma de <b>programación colaborativa en tiempo real</b> diseñada para <b>práctica de DSA, entrevistas técnicas simuladas y mentoría</b>. Desarrollada con <b>React, Node.js, Socket.IO, MongoDB, Judge0 e integración de IA</b>, ofrece edición sincronizada, ejecución de múltiples lenguajes, análisis inteligente del código y flujos de trabajo colaborativos.",
+            "tags": [
+                "React",
+                "Socket.IO",
+                "Node.js",
+                "MongoDB",
+                "Judge0",
+                "IA"
+            ]
+        },
+        "fr": {
+            "title": "Axion - Espace Collaboratif de Programmation en Temps Réel",
+            "text": "Une plateforme de <b>programmation collaborative en temps réel</b> conçue pour la <b>pratique DSA, les entretiens techniques et le mentorat</b>. Développée avec <b>React, Node.js, Socket.IO, MongoDB, Judge0 et l'IA</b>, elle offre une édition synchronisée, l'exécution multi-langages, une analyse intelligente du code et un environnement collaboratif moderne.",
+            "tags": [
+                "React",
+                "Socket.IO",
+                "Node.js",
+                "MongoDB",
+                "Judge0",
+                "IA"
+            ]
+        },
+        "ko": {
+            "title": "Axion - 실시간 협업 코딩 플랫폼",
+            "text": "<b>DSA 연습, 모의 면접 및 기술 멘토링</b>을 위해 설계된 <b>실시간 협업 코딩 플랫폼</b>입니다. <b>React, Node.js, Socket.IO, MongoDB, Judge0 및 AI</b>를 활용하여 실시간 코드 동기화, 다중 언어 실행, AI 코드 분석, 협업 워크플로우 및 LeetCode·Codeforces 문제 가져오기를 지원합니다.",
+            "tags": [
+                "React",
+                "Socket.IO",
+                "Node.js",
+                "MongoDB",
+                "Judge0",
+                "AI"
+            ]
+        }
+    }
+},
+
+{
+    "id": 3,
+    "categoryId": "category_web",
+    "img": "images/pictures/for_33.png",
+    "faIcon": "",
+    "faIconColors": {
+        "bg": "",
+        "fill": ""
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://github.com/Adityakale007/Adaptive-Video-Streaming-Platform",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+            }
+        ],
+        "screenshots": [
+        ],
+        "screenshotsAspectRatio": "16:9",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "Adaptive Video Streaming Platform",
+            "text": "A production-grade <b>video streaming platform</b> inspired by modern OTT architectures, featuring <b>chunked uploads, asynchronous FFmpeg transcoding, Redis-powered job queues, and adaptive HLS streaming</b>. Built with <b>React, Node.js, Express.js, MongoDB, Redis, Bull Queue, and FFmpeg</b>, it delivers scalable video processing, background workers, secure media delivery, and seamless playback across devices.",
+            "tags": [
+                "React",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "Redis",
+                "Bull Queue",
+                "FFmpeg",
+                "HLS",
+                "Streaming",
+                "System Design"
+            ]
+        },
+        "es": {
+            "title": "Plataforma de Streaming de Video Adaptativo",
+            "text": "Una plataforma de <b>streaming de video</b> inspirada en arquitecturas OTT modernas, que incorpora <b>cargas por fragmentos, transcodificación asíncrona con FFmpeg, colas de trabajos con Redis y transmisión adaptativa mediante HLS</b>. Desarrollada con <b>React, Node.js, Express.js, MongoDB, Redis y FFmpeg</b>, ofrece procesamiento de video escalable y reproducción fluida.",
+            "tags": [
+                "React",
+                "Node.js",
+                "Redis",
+                "FFmpeg",
+                "HLS",
+                "Streaming"
+            ]
+        },
+        "fr": {
+            "title": "Plateforme de Streaming Vidéo Adaptatif",
+            "text": "Une plateforme de <b>streaming vidéo</b> inspirée des architectures OTT modernes, intégrant le <b>téléversement par fragments, le transcodage asynchrone avec FFmpeg, les files Redis et le streaming adaptatif HLS</b>. Développée avec <b>React, Node.js, Express.js, MongoDB, Redis et FFmpeg</b>, elle fournit un pipeline vidéo évolutif et performant.",
+            "tags": [
+                "React",
+                "Node.js",
+                "Redis",
+                "FFmpeg",
+                "HLS",
+                "Streaming"
+            ]
+        },
+        "ko": {
+            "title": "적응형 비디오 스트리밍 플랫폼",
+            "text": "현대 OTT 아키텍처에서 영감을 받은 <b>비디오 스트리밍 플랫폼</b>으로, <b>청크 업로드, FFmpeg 비동기 트랜스코딩, Redis 작업 큐, 적응형 HLS 스트리밍</b>을 지원합니다. <b>React, Node.js, Express.js, MongoDB, Redis, FFmpeg</b>를 활용하여 확장 가능한 비디오 처리와 안정적인 스트리밍 환경을 제공합니다.",
+            "tags": [
+                "React",
+                "Node.js",
+                "Redis",
+                "FFmpeg",
+                "HLS",
+                "Streaming"
+            ]
+        }
+    }
+},
+
+{
+                    "id": 4,
                     "categoryId": "category_web",
                     "img": "images/pictures/for_2.png",
                     "faIcon": "",
@@ -155,9 +322,171 @@
                             "tags": ["React", "Framer Motion", "경로 탐색", "시뮬레이션", "시각화"]
                         }
                     }
-                },                
+                },
+
+{
+    "id": 5,
+    "categoryId": "category_mobile",
+    "img": "images/pictures/for_55.png",
+    "faIcon": "",
+    "faIconColors": {
+        "bg": "",
+        "fill": ""
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://github.com/Adityakale007/ArogyaLink",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+            }
+        ],
+        "screenshots": [
+        ],
+        "screenshotsAspectRatio": "9:16",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "ArogyaLink - Smart Healthcare Connectivity Platform",
+            "text": "A production-grade <b>cross-platform healthcare ecosystem</b> built with <b>React Native, Node.js, Express.js, MongoDB, Redis, and Socket.IO</b>. Designed to seamlessly connect <b>Patients, ASHA Workers, PHC Doctors, and Pharmacies</b>, it features role-based dashboards, secure authentication, real-time messaging, emergency SOS, digital health records, pharmacy management, and specialized healthcare modules for child and women's wellness.",
+            "tags": [
+                "React Native",
+                "Expo",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "Redis",
+                "Socket.IO",
+                "Healthcare",
+                "Mobile",
+                "System Design"
+            ]
+        },
+        "es": {
+            "title": "ArogyaLink - Plataforma Inteligente de Conectividad Sanitaria",
+            "text": "Un ecosistema sanitario <b>multiplataforma</b> desarrollado con <b>React Native, Node.js, Express.js, MongoDB, Redis y Socket.IO</b>. Conecta de forma eficiente a <b>Pacientes, Trabajadores ASHA, Médicos PHC y Farmacias</b>, ofreciendo paneles por roles, autenticación segura, mensajería en tiempo real, registros médicos digitales, gestión farmacéutica y módulos especializados para la salud infantil y femenina.",
+            "tags": [
+                "React Native",
+                "Node.js",
+                "MongoDB",
+                "Redis",
+                "Socket.IO",
+                "Healthcare"
+            ]
+        },
+        "fr": {
+            "title": "ArogyaLink - Plateforme Intelligente de Connectivité Médicale",
+            "text": "Un écosystème médical <b>multiplateforme</b> développé avec <b>React Native, Node.js, Express.js, MongoDB, Redis et Socket.IO</b>. Il connecte efficacement les <b>Patients, Agents ASHA, Médecins PHC et Pharmacies</b> grâce à des tableaux de bord selon les rôles, une authentification sécurisée, une messagerie en temps réel, des dossiers médicaux numériques et des modules spécialisés pour la santé des femmes et des enfants.",
+            "tags": [
+                "React Native",
+                "Node.js",
+                "MongoDB",
+                "Redis",
+                "Socket.IO",
+                "Healthcare"
+            ]
+        },
+        "ko": {
+            "title": "ArogyaLink - 스마트 헬스케어 연결 플랫폼",
+            "text": "<b>React Native, Node.js, Express.js, MongoDB, Redis, Socket.IO</b>를 기반으로 구축된 <b>크로스 플랫폼 헬스케어 생태계</b>입니다. <b>환자, ASHA 의료진, PHC 의사 및 약국</b>을 하나의 플랫폼으로 연결하며, 역할 기반 대시보드, 실시간 채팅, 디지털 의료 기록, 응급 SOS, 약국 관리, 여성 및 아동 건강 모듈을 제공합니다.",
+            "tags": [
+                "React Native",
+                "Node.js",
+                "MongoDB",
+                "Redis",
+                "Socket.IO",
+                "Healthcare"
+            ]
+        }
+    }
+},
+                
                 {
-                    "id": 3,
+    "id": 6,
+    "categoryId": "category_web",
+    "img": "images/pictures/for_44.png",
+    "faIcon": "",
+    "faIconColors": {
+        "bg": "",
+        "fill": ""
+    },
+    "preview": {
+        "links": [
+            {
+                "href": "https://github.com/Adityakale007/Real-Time-Chat-App",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+            },
+            {
+                "href": "https://chat-app-ecru-sigma-31.vercel.app/",
+                "tooltipString": "see_project",
+                "faIcon": "fa-solid fa-globe"
+            }
+        ],
+        "screenshots": [
+        ],
+        "screenshotsAspectRatio": "16:9",
+        "youtubeVideo": ""
+    },
+    "locales": {
+        "en": {
+            "title": "Real-Time Chat Application",
+            "text": "A scalable <b>real-time messaging platform</b> built with <b>Node.js, WebSockets, Redis, MongoDB, and WebRTC</b>. It features <b>JWT authentication</b>, persistent chat history, file sharing, online presence, Redis-powered Pub/Sub messaging, and high-quality audio/video calling, delivering a modern communication experience inspired by Discord.",
+            "tags": [
+                "Node.js",
+                "WebSockets",
+                "Redis",
+                "MongoDB",
+                "WebRTC",
+                "JWT",
+                "Express",
+                "Real-Time",
+                "Chat Application",
+                "System Design"
+            ]
+        },
+        "es": {
+            "title": "Aplicación de Chat en Tiempo Real",
+            "text": "Una <b>plataforma de mensajería en tiempo real</b> desarrollada con <b>Node.js, WebSockets, Redis, MongoDB y WebRTC</b>. Incluye <b>autenticación JWT</b>, historial persistente, intercambio de archivos, presencia de usuarios, mensajería Pub/Sub con Redis y llamadas de audio y video para una experiencia moderna inspirada en Discord.",
+            "tags": [
+                "Node.js",
+                "WebSockets",
+                "Redis",
+                "MongoDB",
+                "WebRTC",
+                "JWT"
+            ]
+        },
+        "fr": {
+            "title": "Application de Chat en Temps Réel",
+            "text": "Une <b>plateforme de messagerie en temps réel</b> développée avec <b>Node.js, WebSockets, Redis, MongoDB et WebRTC</b>. Elle intègre <b>l'authentification JWT</b>, l'historique persistant, le partage de fichiers, la présence des utilisateurs, Redis Pub/Sub ainsi que les appels audio/vidéo pour une expérience moderne inspirée de Discord.",
+            "tags": [
+                "Node.js",
+                "WebSockets",
+                "Redis",
+                "MongoDB",
+                "WebRTC",
+                "JWT"
+            ]
+        },
+        "ko": {
+            "title": "실시간 채팅 애플리케이션",
+            "text": "<b>Node.js, WebSockets, Redis, MongoDB, WebRTC</b>를 기반으로 구축한 <b>실시간 채팅 플랫폼</b>입니다. <b>JWT 인증</b>, 영구 채팅 기록, 파일 공유, 온라인 사용자 상태, Redis Pub/Sub 메시징 및 고품질 음성·영상 통화를 지원하여 Discord와 유사한 현대적인 협업 환경을 제공합니다.",
+            "tags": [
+                "Node.js",
+                "WebSockets",
+                "Redis",
+                "MongoDB",
+                "WebRTC",
+                "JWT"
+            ]
+        }
+    }
+},
+                
+                {
+                    "id": 7,
                     "categoryId": "category_web",
                     "img": "images/pictures/for_3.jpg",
                     "faIcon": "",
@@ -206,7 +535,7 @@
                     }
                 },                
                 {
-                    "id": 4,
+                    "id": 8,
                     "categoryId": "category_web",
                     "img": "images/pictures/for_4.jpeg",
                     "faIcon": "",
@@ -255,7 +584,7 @@
                     }
                 },
                 {
-                    "id": 5,
+                    "id": 9,
                     "categoryId": "category_language",
                     "img": "images/pictures/for_5.png",
                     "faIcon": "fa-solid fa-code",
@@ -296,7 +625,7 @@
                     }
                 },                
                 {
-                    "id": 6,
+                    "id": 10,
                     "categoryId": "category_language",
                     "img": "images/pictures/for_6.png",
                     "faIcon": "fa-solid fa-gamepad",
@@ -337,7 +666,7 @@
                     }
                 },                
                 {
-                    "id": 7,
+                    "id": 11,
                     "categoryId": "category_language",
                     "img": "",
                     "faIcon": "fa-solid fa-network-wired",
@@ -378,7 +707,7 @@
                     }
                 },                
                 {
-                    "id": 8,
+                    "id": 12,
                     "categoryId": "category_web",
                     "img": "images/pictures/for_8.png",
                     "faIcon": "fa-solid fa-credit-card",

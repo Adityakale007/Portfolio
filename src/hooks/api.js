@@ -84,6 +84,7 @@ const handlers = {
             const result = await emailjs.send(serviceId, templateId, validationBundle)
             response.success = result.status === 200
         } catch (error) {
+             console.error("EmailJS Error:", error);
             response.success = false
         }
 

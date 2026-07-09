@@ -51,12 +51,12 @@
                     "province": "Maharashtra",
                     "country": "India",
                     "institution": "St. Joseph's School",
-                    "text": "Completed Secondary School Certificate (SSC) with a strong overall performance of [[83%]], establishing a solid foundation in core subjects like [[Mathematics]] and [[Science]].",
+                    "text": "Completed the Secondary School Certificate (SSC) with an overall score of [[83%]], establishing a strong academic foundation in [[Mathematics]], [[Science]], and analytical reasoning. These formative years cultivated the discipline and problem-solving mindset that continue to shape my engineering journey.",
                     "list": [],
                     "tags": [
-                        "Foundational Math",
-                        "Problem Solving",
-                        "Core Subjects"
+                        "Mathematics",
+                        "Science",
+                        "Analytical Thinking"
                     ]
                 },
                 "es": {
@@ -109,19 +109,19 @@
             "dateEnd": {"year": 2023, "month": 6},
             "locales": {
                 "en": {
-                    "title": "{{HSC}} Higher Secondary Certificate",
-                    "province": "Maharashtra",
-                    "country": "India",
-                    "institution": "Thakur College of Science & Commerce",
-                    "text": "Completed Higher Secondary Certificate (HSC) in the Science Stream with a score of [[87%]]. This specialization provided a critical knowledge base in [[Physics]], [[Chemistry]], and [[Mathematics]], directly preparing for the B.Tech program.",
-                    "list": [],
-                    "tags": [
-                        "Physics",
-                        "Chemistry",
-                        "Mathematics",
-                        "Science Stream"
-                    ]
-                },
+                        "title": "{{HSC}} Higher Secondary Certificate",
+                        "province": "Maharashtra",
+                        "country": "India",
+                        "institution": "Thakur College of Science & Commerce",
+                        "text": "Completed the Higher Secondary Certificate (HSC) in the Science stream with an overall score of [[77%]]. Developed a solid conceptual understanding of [[Physics]], [[Chemistry]], and [[Mathematics]], providing the academic foundation for pursuing engineering and software development.",
+                        "list": [],
+                        "tags": [
+                            "Physics",
+                            "Chemistry",
+                            "Mathematics",
+                            "Science"
+                        ]
+                    },
                 "es": {
                     "title": "{{HSC}} Certificado de Secundaria Superior",
                     "province": "Maharashtra",
@@ -175,25 +175,28 @@
             "dateEnd": {"year": 2027, "month": 6},
             "locales": {
                 "en": {
-                    "title": "{{B.Tech}} in Electrical Engineering",
+                    "title": "{{Bachelor of Technology}} in Electrical Engineering",
                     "province": "Chhattisgarh",
                     "country": "India",
                     "institution": "National Institute of Technology, Raipur",
-                    "text": "Currently pursuing a [[Bachelor of Technology (B.Tech) in Electrical Engineering]] at a premier national institute. Successfully completed core coursework and applied knowledge in areas like [[Data Structures]], [[DBMS]], and [[Algorithm Analysis]] through competitive programming and full-stack development projects (e.g., StudyNotion, Paste Vault). Current CGPA is [[7.8/10]].",
+                    "text": "Currently pursuing a [[Bachelor of Technology (B.Tech) in Electrical Engineering]] at one of India's premier National Institutes of Technology with a current CGPA of [[7.8/10]]. Alongside my academic curriculum, I have developed a strong specialization in [[Software Engineering]], [[Data Structures & Algorithms]], [[System Design]], [[Distributed Systems]], and [[Full-Stack Development]] through industry experience, competitive programming, and large-scale engineering projects including StudyNotion, Axion, and an Adaptive Video Streaming Platform.",
                     "list": [
-                        "Data Structures",
-                        "Algorithms Analysis",
-                        "Operating System",
-                        "DBMS"
+                        "Data Structures & Algorithms",
+                        "Database Management Systems",
+                        "Operating Systems",
+                        "Computer Networks",
+                        "Object-Oriented Programming",
+                        "System Design"
                     ],
                     "tags": [
-                        "C++",
-                        "Python",
-                        "ReactJS",
-                        "Algorithms",
-                        "Data Structures",
-                        "DBMS",
-                        "Operating Systems",
+                        "Software Engineering",
+                        "React.js",
+                        "Node.js",
+                        "MongoDB",
+                        "Redis",
+                        "Docker",
+                        "System Design",
+                        "Distributed Systems",
                         "Competitive Programming"
                     ]
                 },
