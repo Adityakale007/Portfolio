@@ -7,7 +7,7 @@ It showcases projects, competitive programming profiles, and a **fully functiona
 
 ## 🌐 Live Demo
 
-🔗 [Visit My Portfolio](https://aditya-kale.vercel.app/)  
+🔗 [Visit My Portfolio](https://aditya-kale.io-tech.workers.dev/)  
 
 ---
 
