@@ -74,8 +74,8 @@
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
                         "links": [
-                            {"href": "https://github.com/Adityakale007/StudyNotion_Full_Stack_app", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"},
-                            {"href": "https://studynotion-frontend.vercel.app/", "tooltipString": "see_project", "faIcon": "fa-solid fa-globe"}
+                            {"href": "https://github.com/Adityakale007/StudyNotion_APP", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"},
+                            {"href": "https://study-notion-app-five.vercel.app/", "tooltipString": "see_project", "faIcon": "fa-solid fa-globe"}
                         ],
                         "screenshots": [
                             "images/pictures/1_1.png",
